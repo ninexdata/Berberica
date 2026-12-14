@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <path id="top" d="M 40 120 A 80 80 0 0 1 200 120"/>
+    <path id="bot" d="M 34 120 A 86 86 0 0 0 206 120"/>
+    <clipPath id="pole"><rect x="109" y="80" width="22" height="80" rx="3"/></clipPath>
+  </defs>
+  <circle cx="120" cy="120" r="116" fill="#F3EFE6" stroke="#141414" stroke-width="6"/>
+  <circle cx="120" cy="120" r="104" fill="none" stroke="#141414" stroke-width="2"/>
+  <text font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-weight="700" font-size="30" letter-spacing="3" fill="#141414"><textPath href="#top" startOffset="50%" text-anchor="middle">BERBERICA</textPath></text>
+  <text font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-weight="700" font-size="24" letter-spacing="2" fill="#141414" dominant-baseline="hanging"><textPath href="#bot" startOffset="50%" text-anchor="middle">BERBERNICA</textPath></text>
+  <rect x="22" y="104" width="196" height="32" rx="4" fill="#F3EFE6" stroke="#141414" stroke-width="3"/>
+  <text x="62" y="127" text-anchor="middle" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-weight="700" font-size="17" fill="#141414">ŠIŠANJE</text>
+  <text x="178" y="127" text-anchor="middle" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-weight="700" font-size="17" fill="#141414">BRIJANJE</text>
+  <rect x="109" y="80" width="22" height="80" rx="3" fill="#ffffff"/>
+  <g clip-path="url(#pole)">
+    <g transform="rotate(-30 120 120)">
+      <rect x="80" y="70" width="80" height="7" fill="#D3202A"/>
+      <rect x="80" y="84" width="80" height="7" fill="#2E3192"/>
+      <rect x="80" y="98" width="80" height="7" fill="#D3202A"/>
+      <rect x="80" y="112" width="80" height="7" fill="#2E3192"/>
+      <rect x="80" y="126" width="80" height="7" fill="#D3202A"/>
+      <rect x="80" y="140" width="80" height="7" fill="#2E3192"/>
+      <rect x="80" y="154" width="80" height="7" fill="#D3202A"/>
+      <rect x="80" y="168" width="80" height="7" fill="#2E3192"/>
+    </g>
+  </g>
+  <rect x="109" y="80" width="22" height="80" rx="3" fill="none" stroke="#141414" stroke-width="3"/>
+  <rect x="105" y="70" width="30" height="11" rx="4" fill="#C9CCD1" stroke="#141414" stroke-width="3"/>
+  <circle cx="120" cy="64" r="7" fill="#C9CCD1" stroke="#141414" stroke-width="3"/>
+  <rect x="105" y="159" width="30" height="11" rx="4" fill="#C9CCD1" stroke="#141414" stroke-width="3"/>
+</svg>
