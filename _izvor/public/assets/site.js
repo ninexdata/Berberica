@@ -80,7 +80,10 @@
   var season = document.querySelector('.season');
   if (season) {
     var md = (new Date().getMonth() + 1) * 100 + new Date().getDate();
-    var key = (md >= 1201 || md <= 107) ? 'praznici' : (md >= 501 && md <= 630) ? 'matura' : (md >= 815 && md <= 910) ? 'skola' : null;
+    var ranges = [[1201, 1231, 'praznici'], [101, 107, 'praznici'], [201, 214, 'valentin'], [301, 308, 'zene'],
+      [501, 630, 'matura'], [701, 814, 'leto'], [815, 910, 'skola'], [1101, 1130, 'movember']];
+    var key = null;
+    ranges.forEach(function (r) { if (md >= r[0] && md <= r[1]) key = r[2]; });
     if (key && season.dataset[key]) { season.querySelector('p').textContent = season.dataset[key]; season.hidden = false; }
   }
 
