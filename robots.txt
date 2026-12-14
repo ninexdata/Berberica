@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://ninexdata.github.io/Berberica/sitemap.xml

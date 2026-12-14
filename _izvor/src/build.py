@@ -20,6 +20,9 @@ PREVIEW_META = ""
 VER = "20261214"
 ARROW = '<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="#D3202A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 BACK = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D3202A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>'
+VIB_ICON = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c5.2 0 8.5 2.6 8.5 7.6 0 5-3.3 7.6-8.5 7.6-.9 0-1.7-.1-2.5-.2L6 20.5v-3.6c-1.9-1.3-2.5-3.4-2.5-6.8C3.5 5.1 6.8 2.5 12 2.5z"/><path d="M9.2 7.4c.3-.3.8-.3 1 .1l.7 1.3c.2.3.1.7-.2.9l-.4.3c.4 1 1.2 1.8 2.2 2.2l.3-.4c.2-.3.6-.4.9-.2l1.3.7c.4.2.4.7.1 1-.6.7-1.5 1-2.4.6-1.9-.8-3.3-2.2-4.1-4.1-.4-.9-.1-1.8.6-2.4z" fill="#fff" stroke="none"/></svg>'
+TEL_ICON = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>'
+IG_ICON = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#141414" stroke="none"/></svg>'
 AV_COLORS = ["#D3202A", "#2E3192", "#141414", "#5F4CE0", "#D3202A"]
 e = html.escape
 
@@ -129,8 +132,9 @@ def footer(pg, third=None):
 <div class="pole"></div>
 <div class="foot">
 <div class="foot-brand"><img src="{pg.u("assets/img/logo.svg")}" alt="" width="56" height="56" loading="lazy"><div><b>Berberica</b>Trgovačka 30, Beograd 11030</div></div>
-<div class="foot-links"><a href="{TEL}">{PHONE_DISPLAY}</a><a href="{VIBER}">Viber</a><a href="{INSTAGRAM}" rel="noopener">Instagram @berbericazarkovo</a><a href="{pg.u(d["priv"])}">{e(t["privacy"])}</a></div>
-<div class="foot-legal">{OWNER}, PIB {PIB}<br>© 2026 Berberica. {e(t["footer_made"])}</div>
+<div class="soc-wrap"><div class="soc"><a href="{VIBER}" style="background:#5F4CE0" aria-label="Viber">{VIB_ICON}</a><a href="{TEL}" style="background:#D3202A" aria-label="{e(t["call"])} {PHONE_DISPLAY}">{TEL_ICON}</a><a href="{INSTAGRAM}" rel="noopener" style="background:#F3EFE6" aria-label="Instagram @berbericazarkovo">{IG_ICON}</a></div>
+<a class="soc-num" href="{TEL}">{PHONE_DISPLAY}</a></div>
+<div class="foot-legal"><a href="{pg.u(d["priv"])}">{e(t["privacy"])}</a><br>{OWNER}, PIB {PIB}<br>© 2026 Berberica. {e(t["footer_made"])}</div>
 </div>
 </footer>
 <nav class="bbar" aria-label="{e(t["call"])}">
@@ -486,7 +490,7 @@ def build_privacy(lang, site):
 def build_404(site):
     t = T["sr"]
     pg = Page("sr", "", "en", site)
-    pg.pre = "/" if site else ""
+    pg.pre = (site + "/") if site else ""
     body = header(pg, "", None) + f"""<main id="main" class="nf">
 <div class="pitch" aria-hidden="true"><div class="goal"><i class="post l"></i><i class="post r"></i><i class="bar"></i><i class="net"></i></div><i class="ball"></i></div>
 <div class="wrap"><p class="kicker">{e(t["nf_kicker"])}</p><h1>{e(t["nf_h1"])}</h1><p>{e(t["nf_p"])}</p>

@@ -169,13 +169,17 @@ body.menu-open{overflow:hidden}
 
 footer{background:var(--ink);color:#d8d4cb;font-size:14px;margin-top:44px}
 footer .pole{height:8px}
-.foot{padding:28px 16px 110px;display:flex;flex-direction:column;gap:18px}
+.foot{padding:28px 16px 110px;display:flex;flex-direction:column;gap:26px}
 .foot-brand{display:flex;align-items:center;gap:12px}
 .foot-brand img{width:56px;height:56px}
 .foot-brand b{display:block;font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:26px;color:var(--paper);letter-spacing:2px;line-height:1}
-.foot-links{display:flex;flex-wrap:wrap;gap:8px 20px}
-.foot-links a{color:var(--paper);min-height:32px;display:inline-flex;align-items:center}
-.foot-legal{font-size:12px;color:#8d887e}
+.foot-legal{font-size:12px;color:#8d887e;line-height:1.7}
+.foot-legal a{color:var(--paper);font-size:14px}
+.soc-wrap{display:flex;flex-direction:column;gap:14px;padding:24px 0;border-top:1px solid rgba(243,239,230,.15);border-bottom:1px solid rgba(243,239,230,.15)}
+.soc{display:flex;gap:12px}
+.soc a{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:transform .2s}
+.soc a:hover{transform:translateY(-2px)}
+.soc-num{color:var(--paper);font-family:Anton,sans-serif;font-size:22px;letter-spacing:1px;text-decoration:none;align-self:flex-start}
 
 .bbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px 12px calc(12px + env(safe-area-inset-bottom));background:var(--paper);border-top:3px solid var(--ink)}
 .bbar a{min-height:50px;border-radius:12px;color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;text-decoration:none}
@@ -314,6 +318,8 @@ footer .pole{height:8px}
   .loc figure img{height:340px}
   .loc-btns{flex-direction:row}
   .foot{flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:40px 24px}
+  .soc-wrap{align-items:center;padding:0;border:0}
+  .soc-num{align-self:center}
   .phero{min-height:520px}.phero h1{font-size:88px}
   .ahero{min-height:540px}.ahero h1{font-size:76px}
   .bhero{padding:60px 0 50px}.bhero h1{font-size:96px}.bhero .wm{width:340px;height:340px;right:6%}
